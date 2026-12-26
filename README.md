@@ -1,6 +1,6 @@
 # Writer portfolio — one-page template
 
-Live demo: https://pnelycrI.github.io/writer-site-demo/ (mirror: https://bnlestry-writer-demo.surge.sh)
+Live demo: https://pnelycrI.github.io/writer-site-demo/ (mirror: https://pnelycri.github.io/writer-site-demo/)
 
 A single `index.html` for writers: bio, filterable "Selected writing" grid, contact form, dark mode, phone layout. No frameworks, no build step; all editable text lives in one clearly labelled block.
 
